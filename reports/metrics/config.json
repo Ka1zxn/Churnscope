@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "folds": 3,
+  "test_fraction": 0.2,
+  "validation_fraction": 0.2,
+  "trees": 100,
+  "ap_tolerance": 0.005,
+  "sample_rows": null,
+  "bootstrap": 300
+}

@@ -1,0 +1,39 @@
+name: ChurnScope checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+        with:
+          version: '0.13.6'
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: uv sync --locked
+      - run: |
+          .venv/bin/ruff check src backend tests
+          .venv/bin/ruff format --check src backend tests
+          .venv/bin/mypy src backend
+          .venv/bin/python -m churnscope.train
+          .venv/bin/python -m pytest -q --cov=churnscope --cov=backend
+      - run: |
+          npm ci --prefix frontend
+          npm run lint --prefix frontend
+          npm run build --prefix frontend
+          cd frontend && npx playwright install --with-deps chromium
+      - run: docker compose build
+      - name: Test the composed application
+        run: |
+          docker compose up -d --wait --wait-timeout 120
+          npm test --prefix frontend
+      - if: always()
+        run: docker compose down

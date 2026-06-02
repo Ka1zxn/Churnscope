@@ -1,0 +1,37 @@
+[project]
+name="churnscope"
+version="0.1.0"
+requires-python=">=3.12,<3.14"
+dependencies=[
+"fastapi>=0.120,<1","uvicorn>=0.34,<1","numpy>=2,<3","pandas>=2.3,<3",
+"scikit-learn>=1.7,<1.9","xgboost>=3,<4","scipy>=1.15,<2","joblib>=1.5,<2","pydantic>=2.11,<3"
+]
+[project.optional-dependencies]
+analysis=[
+    "mlflow-skinny>=3,<4",
+    "seaborn>=0.13",
+    "matplotlib>=3.10",
+    "shap>=0.49",
+    "ipykernel",
+    "nbclient",
+    "nbformat",
+    "sqlalchemy>=2,<3",
+    "alembic>=1.14,<2",
+]
+[dependency-groups]
+dev=[
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "mypy",
+    "httpx2>=2.18.1",
+]
+[build-system]
+requires=["hatchling"]
+build-backend="hatchling.build"
+[tool.hatch.build.targets.wheel]
+packages=["src/churnscope"]
+[tool.ruff.lint]
+select=["E4","E7","E9","F","I"]
+[tool.mypy]
+ignore_missing_imports=true

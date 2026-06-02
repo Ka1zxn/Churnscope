@@ -1,0 +1,513 @@
+{
+  "customers": 7043,
+  "churned": 1869,
+  "monthly": 64.76169246059918,
+  "missing": {
+    "tenure": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 11,
+    "gender": 0,
+    "SeniorCitizen": 0,
+    "Partner": 0,
+    "Dependents": 0,
+    "PhoneService": 0,
+    "MultipleLines": 0,
+    "InternetService": 0,
+    "OnlineSecurity": 0,
+    "OnlineBackup": 0,
+    "DeviceProtection": 0,
+    "TechSupport": 0,
+    "StreamingTV": 0,
+    "StreamingMovies": 0,
+    "Contract": 0,
+    "PaperlessBilling": 0,
+    "PaymentMethod": 0,
+    "customerID": 0,
+    "Churn": 0
+  },
+  "duplicate_ids": 0,
+  "iqr_outliers": {
+    "tenure": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 0
+  },
+  "numeric": {
+    "tenure": {
+      "count": 7043.0,
+      "mean": 32.37114865824223,
+      "std": 24.55948102309446,
+      "min": 0.0,
+      "25%": 9.0,
+      "50%": 29.0,
+      "75%": 55.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "count": 7043.0,
+      "mean": 64.76169246059918,
+      "std": 30.090047097678493,
+      "min": 18.25,
+      "25%": 35.5,
+      "50%": 70.35,
+      "75%": 89.85,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "count": 7032.0,
+      "mean": 2283.3004408418656,
+      "std": 2266.771361883145,
+      "min": 18.8,
+      "25%": 401.45,
+      "50%": 1397.475,
+      "75%": 3794.7375,
+      "max": 8684.8
+    }
+  },
+  "correlations": {
+    "tenure": {
+      "tenure": 1.0,
+      "MonthlyCharges": 0.24789985628615094,
+      "TotalCharges": 0.8258804609332019
+    },
+    "MonthlyCharges": {
+      "tenure": 0.24789985628615094,
+      "MonthlyCharges": 1.0,
+      "TotalCharges": 0.6510648032262017
+    },
+    "TotalCharges": {
+      "tenure": 0.8258804609332019,
+      "MonthlyCharges": 0.6510648032262017,
+      "TotalCharges": 1.0
+    }
+  },
+  "segments": {
+    "gender": [
+      {
+        "label": "Female",
+        "customers": 3488,
+        "churned": 939,
+        "rate": 0.26920871559633025
+      },
+      {
+        "label": "Male",
+        "customers": 3555,
+        "churned": 930,
+        "rate": 0.2616033755274262
+      }
+    ],
+    "SeniorCitizen": [
+      {
+        "label": "0",
+        "customers": 5901,
+        "churned": 1393,
+        "rate": 0.23606168446026096
+      },
+      {
+        "label": "1",
+        "customers": 1142,
+        "churned": 476,
+        "rate": 0.4168126094570928
+      }
+    ],
+    "Partner": [
+      {
+        "label": "No",
+        "customers": 3641,
+        "churned": 1200,
+        "rate": 0.32957978577313923
+      },
+      {
+        "label": "Yes",
+        "customers": 3402,
+        "churned": 669,
+        "rate": 0.1966490299823633
+      }
+    ],
+    "Dependents": [
+      {
+        "label": "No",
+        "customers": 4933,
+        "churned": 1543,
+        "rate": 0.3127914048246503
+      },
+      {
+        "label": "Yes",
+        "customers": 2110,
+        "churned": 326,
+        "rate": 0.15450236966824646
+      }
+    ],
+    "PhoneService": [
+      {
+        "label": "No",
+        "customers": 682,
+        "churned": 170,
+        "rate": 0.24926686217008798
+      },
+      {
+        "label": "Yes",
+        "customers": 6361,
+        "churned": 1699,
+        "rate": 0.2670963684955196
+      }
+    ],
+    "MultipleLines": [
+      {
+        "label": "No",
+        "customers": 3390,
+        "churned": 849,
+        "rate": 0.2504424778761062
+      },
+      {
+        "label": "No phone service",
+        "customers": 682,
+        "churned": 170,
+        "rate": 0.24926686217008798
+      },
+      {
+        "label": "Yes",
+        "customers": 2971,
+        "churned": 850,
+        "rate": 0.286098956580276
+      }
+    ],
+    "InternetService": [
+      {
+        "label": "DSL",
+        "customers": 2421,
+        "churned": 459,
+        "rate": 0.1895910780669145
+      },
+      {
+        "label": "Fiber optic",
+        "customers": 3096,
+        "churned": 1297,
+        "rate": 0.4189276485788114
+      },
+      {
+        "label": "No",
+        "customers": 1526,
+        "churned": 113,
+        "rate": 0.07404980340760157
+      }
+    ],
+    "OnlineSecurity": [
+      {
+        "label": "No",
+        "customers": 3498,
+        "churned": 1461,
+        "rate": 0.4176672384219554
+      },
+      {
+        "label": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "rate": 0.07404980340760157
+      },
+      {
+        "label": "Yes",
+        "customers": 2019,
+        "churned": 295,
+        "rate": 0.14611193660227836
+      }
+    ],
+    "OnlineBackup": [
+      {
+        "label": "No",
+        "customers": 3088,
+        "churned": 1233,
+        "rate": 0.39928756476683935
+      },
+      {
+        "label": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "rate": 0.07404980340760157
+      },
+      {
+        "label": "Yes",
+        "customers": 2429,
+        "churned": 523,
+        "rate": 0.21531494442157267
+      }
+    ],
+    "DeviceProtection": [
+      {
+        "label": "No",
+        "customers": 3095,
+        "churned": 1211,
+        "rate": 0.3912762520193861
+      },
+      {
+        "label": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "rate": 0.07404980340760157
+      },
+      {
+        "label": "Yes",
+        "customers": 2422,
+        "churned": 545,
+        "rate": 0.2250206440957886
+      }
+    ],
+    "TechSupport": [
+      {
+        "label": "No",
+        "customers": 3473,
+        "churned": 1446,
+        "rate": 0.4163547365390153
+      },
+      {
+        "label": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "rate": 0.07404980340760157
+      },
+      {
+        "label": "Yes",
+        "customers": 2044,
+        "churned": 310,
+        "rate": 0.15166340508806261
+      }
+    ],
+    "StreamingTV": [
+      {
+        "label": "No",
+        "customers": 2810,
+        "churned": 942,
+        "rate": 0.33523131672597867
+      },
+      {
+        "label": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "rate": 0.07404980340760157
+      },
+      {
+        "label": "Yes",
+        "customers": 2707,
+        "churned": 814,
+        "rate": 0.30070188400443293
+      }
+    ],
+    "StreamingMovies": [
+      {
+        "label": "No",
+        "customers": 2785,
+        "churned": 938,
+        "rate": 0.33680430879712747
+      },
+      {
+        "label": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "rate": 0.07404980340760157
+      },
+      {
+        "label": "Yes",
+        "customers": 2732,
+        "churned": 818,
+        "rate": 0.29941434846266474
+      }
+    ],
+    "Contract": [
+      {
+        "label": "Month-to-month",
+        "customers": 3875,
+        "churned": 1655,
+        "rate": 0.4270967741935484
+      },
+      {
+        "label": "One year",
+        "customers": 1473,
+        "churned": 166,
+        "rate": 0.11269517990495587
+      },
+      {
+        "label": "Two year",
+        "customers": 1695,
+        "churned": 48,
+        "rate": 0.02831858407079646
+      }
+    ],
+    "PaperlessBilling": [
+      {
+        "label": "No",
+        "customers": 2872,
+        "churned": 469,
+        "rate": 0.1633008356545961
+      },
+      {
+        "label": "Yes",
+        "customers": 4171,
+        "churned": 1400,
+        "rate": 0.33565092304003835
+      }
+    ],
+    "PaymentMethod": [
+      {
+        "label": "Bank transfer (automatic)",
+        "customers": 1544,
+        "churned": 258,
+        "rate": 0.16709844559585493
+      },
+      {
+        "label": "Credit card (automatic)",
+        "customers": 1522,
+        "churned": 232,
+        "rate": 0.15243101182654403
+      },
+      {
+        "label": "Electronic check",
+        "customers": 2365,
+        "churned": 1071,
+        "rate": 0.4528541226215645
+      },
+      {
+        "label": "Mailed check",
+        "customers": 1612,
+        "churned": 308,
+        "rate": 0.19106699751861042
+      }
+    ],
+    "tenure": [
+      {
+        "label": "0\u20136",
+        "customers": 1481,
+        "churned": 784,
+        "rate": 0.5293720459149224
+      },
+      {
+        "label": "7\u201312",
+        "customers": 705,
+        "churned": 253,
+        "rate": 0.3588652482269504
+      },
+      {
+        "label": "13\u201318",
+        "customers": 548,
+        "churned": 177,
+        "rate": 0.32299270072992703
+      },
+      {
+        "label": "19\u201324",
+        "customers": 476,
+        "churned": 117,
+        "rate": 0.24579831932773108
+      },
+      {
+        "label": "25\u201330",
+        "customers": 431,
+        "churned": 94,
+        "rate": 0.21809744779582366
+      },
+      {
+        "label": "31\u201336",
+        "customers": 401,
+        "churned": 86,
+        "rate": 0.2144638403990025
+      },
+      {
+        "label": "37\u201342",
+        "customers": 379,
+        "churned": 83,
+        "rate": 0.21899736147757257
+      },
+      {
+        "label": "43\u201348",
+        "customers": 383,
+        "churned": 62,
+        "rate": 0.1618798955613577
+      },
+      {
+        "label": "49\u201354",
+        "customers": 420,
+        "churned": 68,
+        "rate": 0.1619047619047619
+      },
+      {
+        "label": "55\u201360",
+        "customers": 412,
+        "churned": 52,
+        "rate": 0.1262135922330097
+      },
+      {
+        "label": "61\u201366",
+        "customers": 463,
+        "churned": 43,
+        "rate": 0.09287257019438445
+      },
+      {
+        "label": "67\u201372",
+        "customers": 944,
+        "churned": 50,
+        "rate": 0.05296610169491525
+      }
+    ],
+    "MonthlyCharges": [
+      {
+        "label": "(18.249, 25.05]",
+        "customers": 1420,
+        "churned": 130,
+        "rate": 0.09154929577464789
+      },
+      {
+        "label": "(25.05, 58.83]",
+        "customers": 1397,
+        "churned": 349,
+        "rate": 0.24982104509663564
+      },
+      {
+        "label": "(58.83, 79.1]",
+        "customers": 1411,
+        "churned": 420,
+        "rate": 0.297661233167966
+      },
+      {
+        "label": "(79.1, 94.25]",
+        "customers": 1407,
+        "churned": 508,
+        "rate": 0.36105188343994316
+      },
+      {
+        "label": "(94.25, 118.75]",
+        "customers": 1408,
+        "churned": 462,
+        "rate": 0.328125
+      }
+    ],
+    "TotalCharges": [
+      {
+        "label": "(18.799, 267.07]",
+        "customers": 1407,
+        "churned": 647,
+        "rate": 0.4598436389481166
+      },
+      {
+        "label": "(267.07, 944.17]",
+        "customers": 1406,
+        "churned": 407,
+        "rate": 0.2894736842105263
+      },
+      {
+        "label": "(944.17, 2048.95]",
+        "customers": 1406,
+        "churned": 292,
+        "rate": 0.20768136557610242
+      },
+      {
+        "label": "(2048.95, 4475.41]",
+        "customers": 1406,
+        "churned": 324,
+        "rate": 0.23044096728307253
+      },
+      {
+        "label": "(4475.41, 8684.8]",
+        "customers": 1407,
+        "churned": 199,
+        "rate": 0.1414356787491116
+      }
+    ]
+  }
+}
