@@ -5,6 +5,16 @@ A local telecom retention workbench. Estimate churn risk for an individual or a 
 
 The [Loopo interface](docs/UI_DESIGN_DECISIONS.md) includes a [mobile layout](docs/overview-mobile.png), Ctrl+K page search and adjustable table density. Only density is saved in browser preferences.
 
+## Languages and technologies
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, TypeScript, HTML, CSS, PowerShell |
+| Machine learning | scikit-learn, XGBoost, pandas, NumPy, MLflow |
+| Backend | FastAPI, Pydantic, Uvicorn |
+| Frontend | React, Vite, Tailwind CSS, Recharts |
+| Testing and delivery | pytest, Playwright, Ruff, ESLint, Docker Compose, GitHub Actions |
+
 ## What the model learned
 
 On the [IBM Telco sample](docs/DATASET.md), 1,869 of 7,043 customers churned. Month-to-month customers accounted for 1,655 of these cases. Contract, tenure and internet service are informative associations. The dataset does not establish which intervention would prevent churn.
